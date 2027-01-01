@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soft key drop shadow with continuous squircle contour -->
+    <path
+        android:fillColor="#2E2A3A52"
+        android:pathData="M43.329,32 H64.671 C76.956,32 81.5,36.544 81.5,48.829 V67.671 C81.5,79.956 76.956,84.5 64.671,84.5 H43.329 C31.044,84.5 26.5,79.956 26.5,67.671 V48.829 C26.5,36.544 31.044,32 43.329,32 Z" />
+    <!-- Keycap lower skirt -->
+    <path
+        android:fillColor="#FFB5C0D0"
+        android:pathData="M42.682,29.5 H65.318 C77.131,29.5 81.5,33.869 81.5,45.682 V65.818 C81.5,77.631 77.131,82 65.318,82 H42.682 C30.869,82 26.5,77.631 26.5,65.818 V45.682 C26.5,33.869 30.869,29.5 42.682,29.5 Z" />
+    <!-- Pure white keycap top face -->
+    <path android:pathData="M42.035,26 H65.965 C77.306,26 81.5,30.194 81.5,41.535 V62.465 C81.5,73.806 77.306,78 65.965,78 H42.035 C30.694,78 26.5,73.806 26.5,62.465 V41.535 C26.5,30.194 30.694,26 42.035,26 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="26"
+                android:endX="54"
+                android:endY="78"
+                android:type="linear">
+                <item android:color="#FFFFFFFF" android:offset="0.0" />
+                <item android:color="#FFF6F8FB" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Subtle top bevel highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41.828,26.7 H66.172 C76.85,26.7 80.8,30.65 80.8,41.328 V62.672 C80.8,73.35 76.85,77.3 66.172,77.3 H41.828 C31.15,77.3 27.2,73.35 27.2,62.672 V41.328 C27.2,30.65 31.15,26.7 41.828,26.7 Z"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFFFF" />
+    <!-- Blue typing cursor stem (left vertical bar, symmetrically centered with right bars) -->
+    <path android:pathData="M42.2,38 A2.7,2.7 0 0,1 44.9,40.7 V63.3 A2.7,2.7 0 0,1 42.2,66 A2.7,2.7 0 0,1 39.5,63.3 V40.7 A2.7,2.7 0 0,1 42.2,38 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="42.2"
+                android:startY="38"
+                android:endX="42.2"
+                android:endY="66"
+                android:type="linear">
+                <item android:color="#FF2294FF" android:offset="0.0" />
+                <item android:color="#FF0068EB" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Upper long horizontal line (KeySlate dark ink #1A1F2B) -->
+    <path
+        android:fillColor="#FF1A1F2B"
+        android:pathData="M51.9,43.3 H65.8 A2.7,2.7 0 0,1 68.5,46 A2.7,2.7 0 0,1 65.8,48.7 H51.9 A2.7,2.7 0 0,1 49.2,46 A2.7,2.7 0 0,1 51.9,43.3 Z" />
+    <!-- Lower short horizontal line (App palette neutral gray #8E8E93) -->
+    <path
+        android:fillColor="#FF8E8E93"
+        android:pathData="M51.9,55.3 H59.1 A2.7,2.7 0 0,1 61.8,58 A2.7,2.7 0 0,1 59.1,60.7 H51.9 A2.7,2.7 0 0,1 49.2,58 A2.7,2.7 0 0,1 51.9,55.3 Z" />
+</vector>

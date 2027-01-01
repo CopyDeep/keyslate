@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Root & Top Control Deck -->
+    <item name="keyslate_pull_layout" type="id" />
+    <item name="keyslate_stage_host" type="id" />
+    <item name="deck_btn_appearance" type="id" />
+    <item name="deck_btn_options" type="id" />
+    <item name="deck_btn_about" type="id" />
+    <item name="deck_btn_demo" type="id" />
+    <item name="deck_btn_bench" type="id" />
+    <item name="deck_btn_color_mode" type="id" />
+    <item name="deck_btn_tools" type="id" />
+    <item name="deck_tool_clip_normal" type="id" />
+    <item name="deck_tool_clip_sensitive" type="id" />
+    <item name="deck_tool_rotation" type="id" />
+    <item name="deck_about_github_btn" type="id" />
+    <item name="deck_about_bilibili_btn" type="id" />
+
+    <!-- Demo Stage -->
+    <item name="demo_stage_root" type="id" />
+    <item name="demo_editor" type="id" />
+    <item name="demo_editor_secondary" type="id" />
+
+    <!-- Appearance & Advanced Detent Sheet -->
+    <item name="appearance_sheet_root" type="id" />
+    <item name="appearance_sheet_grabber" type="id" />
+    <item name="appearance_font_minus_btn" type="id" />
+    <item name="appearance_font_plus_btn" type="id" />
+    <item name="appearance_font_value" type="id" />
+    <item name="appearance_font_reset_btn" type="id" />
+    <item name="appearance_cursor_hide_btn" type="id" />
+    <item name="appearance_reset_btn" type="id" />
+    <item name="advanced_two_finger_unfocus_row" type="id" />
+    <item name="advanced_auto_focus_row" type="id" />
+    <item name="advanced_hide_status_bar_row" type="id" />
+    <item name="advanced_reclaim_status_bar_row" type="id" />
+    <item name="advanced_language_row" type="id" />
+    <item name="advanced_language_system_btn" type="id" />
+    <item name="advanced_language_zh_btn" type="id" />
+    <item name="advanced_language_en_btn" type="id" />
+    <item name="advanced_reset_field_row" type="id" />
+
+    <!-- Multi-Field Protocol Bench -->
+    <item name="bench_root" type="id" />
+    <item name="bench_filter_bar" type="id" />
+    <item name="bench_add_group_btn" type="id" />
+    <item name="bench_categories_toggle_btn" type="id" />
+    <item name="bench_inspector_bar" type="id" />
+    <item name="bench_inspector_title" type="id" />
+    <item name="bench_inspector_meta" type="id" />
+    <item name="bench_inspector_event" type="id" />
+    <item name="bench_inspector_toggle_btn" type="id" />
+    <item name="bench_inspector_reset_btn" type="id" />
+    <item name="bench_inspector_prev_btn" type="id" />
+    <item name="bench_inspector_next_btn" type="id" />
+    <item name="bench_inspector_pos_text" type="id" />
+    <item name="bench_inspector_events_log" type="id" />
+    <item name="bench_summary_bar" type="id" />
+    <item name="bench_summary_text" type="id" />
+    <item name="bench_edit_group_btn" type="id" />
+    <item name="bench_clear_btn" type="id" />
+    <item name="bench_list_container" type="id" />
+    <item name="bench_group_picker_root" type="id" />
+    <item name="bench_picker_select_all_btn" type="id" />
+    <item name="bench_picker_select_none_btn" type="id" />
+    <item name="bench_picker_save_btn" type="id" />
+
+    <!-- Recreating Rotation Stage -->
+    <item name="rotation_stage_root" type="id" />
+    <item name="rotation_stage_status" type="id" />
+    <item name="rotation_stage_editor" type="id" />
+    <item name="rotation_recreate_btn" type="id" />
+</resources>
